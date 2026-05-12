@@ -1,0 +1,18 @@
+{
+  "port": 8070,
+  "secretKey": "THISISMYSECURETOKEN",
+  "db": {
+    "type": "postgres",
+    "host": "localhost",
+    "port": 5433,
+    "user": "postgres",
+    "pass": "cs-martins2",
+    "database": "chatbot"
+  },
+  "browserArgs": [
+    "--no-sandbox",
+    "--disable-setuid-sandbox",
+    "--proxy-server='direct://'",
+    "--proxy-bypass-list=*"
+  ]
+}
